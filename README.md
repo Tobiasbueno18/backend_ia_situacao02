@@ -12,10 +12,10 @@ Back-end desenvolvido em Node.js, Express e MariaDB para cadastrar usuários, re
 ![GET Usuários](docs/get-usuarios.png)
 
 ### 2. Busca de usuário por ID
-![GET Usuário por ID](docs/get-usuario-id.png)
+![GET Usuário por ID](docs/get-usuarios-id.png)
 
 ### 3. Cadastro de usuário
-![POST Usuários](docs/post-usuarios.png)
+![POST Usuários](docs/cadastrar-usuario.png)
 
 ### 4. Atualização de usuário
 ![PUT Usuários](docs/put-usuarios.png)
